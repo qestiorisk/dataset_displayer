@@ -1,0 +1,106 @@
+[project]
+name = "datasets-displayer"
+version = "0.1.0"
+description = "A FastAPI backend for reading and serving datasets from various sources like HuggingFace"
+readme = "README.md"
+authors = [
+    {name = "Your Name", email = "your.email@example.com"}
+]
+keywords = ["fastapi", "datasets", "huggingface", "api", "machine-learning"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Framework :: FastAPI",
+]
+requires-python = ">=3.11"
+dependencies = [
+    "datasets>=4.1.1",
+    "fastapi[standard]>=0.118.0",
+    "numpy>=2.3.3",
+    "pandas>=2.3.3",
+    "pydantic-settings>=2.11.0",
+    "pydantic[email]>=2.11.9",
+    "python-dotenv>=1.1.1",
+    "python-multipart>=0.0.20",
+    "requests>=2.32.5",
+    "sqlmodel>=0.0.25",
+    "transformers>=4.56.2",
+    "uvicorn[standard]>=0.37.0",
+]
+
+[dependency-groups]
+dev = [
+    "black>=25.9.0",
+    "httpx>=0.28.1",
+    "isort>=6.0.1",
+    "mypy>=1.18.2",
+    "pytest>=8.4.2",
+    "pytest-asyncio>=1.2.0",
+    "requests>=2.32.5",
+]
+
+[project.scripts]
+download-dataset = "job.download_huggingface_dataset:main"
+check-datasets = "job.check_datasets:main"
+register-dataset = "register_dataset:main"
+
+[tool.black]
+line-length = 88
+target-version = ['py311']
+include = '\.pyi?$'
+extend-exclude = '''
+/(
+  # directories
+  \.eggs
+  | \.git
+  | \.hg
+  | \.mypy_cache
+  | \.tox
+  | \.venv
+  | build
+  | dist
+)/
+'''
+
+[tool.isort]
+profile = "black"
+line_length = 88
+multi_line_output = 3
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+exclude = [
+    ".venv",
+    "tests",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "-v --tb=short"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*", "job*"]
+exclude = ["tests*", "logs*", "cache*", "datasets*"]
+
+[tool.uv]
+package = true
+dev-dependencies = [
+    "pytest>=8.4.2",
+    "pytest-asyncio>=1.2.0",
+    "httpx>=0.28.1",
+    "black>=25.9.0",
+    "isort>=6.0.1",
+    "mypy>=1.18.2",
+]
+
+

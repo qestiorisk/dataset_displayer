@@ -1,0 +1,71 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "multilingual-thinking",
+  "dataset_size": 8900623,
+  "description": "",
+  "download_checksums": {
+    "hf://datasets/HuggingFaceH4/Multilingual-Thinking@f423949d2726f5a5633ea10ac45bc1ea1e0de6e7/data/train-00000-of-00001.parquet": {
+      "num_bytes": 5290171,
+      "checksum": null
+    }
+  },
+  "download_size": 5290171,
+  "features": {
+    "reasoning_language": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "developer": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "user": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "analysis": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "final": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "messages": {
+      "feature": {
+        "content": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "role": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "thinking": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      "_type": "List"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 14190794,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 8900623,
+      "num_examples": 1000,
+      "dataset_name": "multilingual-thinking"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

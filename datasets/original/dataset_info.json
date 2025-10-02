@@ -1,0 +1,23 @@
+{
+  "name": "Multilingual-Thinking",
+  "original_name": "HuggingFaceH4/Multilingual-Thinking",
+  "description": "Original dataset downloaded from HuggingFaceH4/Multilingual-Thinking",
+  "total_samples": 1000,
+  "language_distribution": {
+    "French": 200,
+    "English": 200,
+    "German": 200,
+    "Spanish": 200,
+    "Italian": 200
+  },
+  "downloaded_at": "2025-10-01T22:01:15.219627",
+  "features": [
+    "reasoning_language",
+    "developer",
+    "user",
+    "analysis",
+    "final",
+    "messages"
+  ],
+  "version": "original"
+}

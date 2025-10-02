@@ -1,0 +1,45 @@
+2025-10-01 21:40:29,850 - INFO - 開始下載數據集: squad
+2025-10-01 21:40:39,537 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-10-01 21:40:42,030 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-10-01 21:40:47,679 - INFO - 數據集下載成功！
+2025-10-01 21:40:47,679 - INFO - 數據集類型: <class 'datasets.dataset_dict.DatasetDict'>
+2025-10-01 21:40:47,679 - INFO - 數據集分割: ['train', 'validation']
+2025-10-01 21:40:47,679 - INFO - 訓練集大小: 87599 筆數據
+2025-10-01 21:40:47,680 - INFO - 特徵欄位: ['id', 'title', 'context', 'question', 'answers']
+2025-10-01 21:40:47,680 - ERROR - 下載數據集時發生錯誤: 'reasoning_language'
+2025-10-01 21:44:12,861 - INFO - 開始下載數據集: squad
+2025-10-01 21:44:21,651 - INFO - 數據集下載成功！
+2025-10-01 21:44:21,651 - INFO - 數據集類型: <class 'datasets.dataset_dict.DatasetDict'>
+2025-10-01 21:44:21,651 - INFO - 數據集分割: ['train', 'validation']
+2025-10-01 21:44:21,651 - INFO - 訓練集大小: 87599 筆數據
+2025-10-01 21:44:21,652 - INFO - 特徵欄位: ['id', 'title', 'context', 'question', 'answers']
+2025-10-01 21:44:21,652 - INFO - 此資料集沒有語言分布資訊
+2025-10-01 21:44:21,652 - INFO - 數據集下載和分析完成！
+2025-10-01 21:51:03,343 - INFO - 開始下載數據集: HuggingFaceH4/Multilingual-Thinking
+2025-10-01 21:51:08,587 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-10-01 21:51:09,658 - INFO - 數據集下載成功！
+2025-10-01 21:51:09,659 - INFO - 數據集類型: <class 'datasets.dataset_dict.DatasetDict'>
+2025-10-01 21:51:09,659 - INFO - 數據集分割: ['train']
+2025-10-01 21:51:09,659 - INFO - 訓練集大小: 1000 筆數據
+2025-10-01 21:51:09,659 - INFO - 特徵欄位: ['reasoning_language', 'developer', 'user', 'analysis', 'final', 'messages']
+2025-10-01 21:51:09,736 - INFO - 語言分布統計:
+2025-10-01 21:51:09,736 - INFO -   French: 200 筆 (20.0%)
+2025-10-01 21:51:09,736 - INFO -   English: 200 筆 (20.0%)
+2025-10-01 21:51:09,736 - INFO -   German: 200 筆 (20.0%)
+2025-10-01 21:51:09,736 - INFO -   Spanish: 200 筆 (20.0%)
+2025-10-01 21:51:09,737 - INFO -   Italian: 200 筆 (20.0%)
+2025-10-01 21:51:09,737 - INFO - 數據集下載和分析完成！
+2025-10-01 22:01:09,970 - INFO - 開始下載數據集: HuggingFaceH4/Multilingual-Thinking
+2025-10-01 22:01:14,307 - INFO - 數據集下載成功！
+2025-10-01 22:01:14,308 - INFO - 數據集類型: <class 'datasets.dataset_dict.DatasetDict'>
+2025-10-01 22:01:14,308 - INFO - 數據集分割: ['train']
+2025-10-01 22:01:14,308 - INFO - 保存原始數據集到: D:\github_for_work\datasets_displayer\datasets\original
+2025-10-01 22:01:14,582 - INFO - 訓練集大小: 1000 筆數據
+2025-10-01 22:01:14,582 - INFO - 特徵欄位: ['reasoning_language', 'developer', 'user', 'analysis', 'final', 'messages']
+2025-10-01 22:01:15,218 - INFO - 語言分布統計:
+2025-10-01 22:01:15,218 - INFO -   French: 200 筆 (20.0%)
+2025-10-01 22:01:15,219 - INFO -   English: 200 筆 (20.0%)
+2025-10-01 22:01:15,219 - INFO -   German: 200 筆 (20.0%)
+2025-10-01 22:01:15,219 - INFO -   Spanish: 200 筆 (20.0%)
+2025-10-01 22:01:15,219 - INFO -   Italian: 200 筆 (20.0%)
+2025-10-01 22:01:15,223 - INFO - 數據集下載、保存和分析完成！
